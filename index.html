@@ -1,35 +1,7 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Меню</title>
-  <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--tg-theme-bg-color, #fff);
-      color: var(--tg-theme-text-color, #000);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    a {
-      display: block;
-      padding: 18px;
-      border-radius: 12px;
-      background: #0088cc;
-      color: #fff;
-      text-decoration: none;
-      font-size: 17px;
-      font-weight: 600;
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-  <a href="https://natalia93-coder.github.io/MW-menu-app/">🍔 Сделать заказ</a>
-  <a href="https://natalia93-coder.github.io/Misty_Wood_expenses_app/">💸 Внести расход</a>
-</body>
-</html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Misty Wood</title><script src="https://telegram.org/js/telegram-web-app.js"></script><style>
+:root{color-scheme:dark;--green:#39FF14}*{box-sizing:border-box}html{background:#000}body{margin:0 auto;max-width:560px;min-height:100vh;min-height:100dvh;background:#000;color:#fff;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:26px 20px;position:relative;isolation:isolate;overflow-x:hidden}body:before,body:after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 9px,#39ff1440 10px 12px,transparent 13px 17px)}body:before{width:210px;height:210px;right:-100px;top:-90px}body:after{width:300px;height:300px;right:-75px;bottom:-180px}header{text-align:center;margin:15px 0 28px}.brand{width:225px;max-width:90%;height:auto}.subtitle{line-height:1.55;color:#ccc;margin:12px auto 0}nav{display:grid;gap:14px}a,.pending{display:flex;align-items:center;gap:16px;border:1px solid #525252;border-radius:18px;background:linear-gradient(120deg,#171717,#0c0c0c);padding:19px 16px;min-height:78px;text-decoration:none;color:#fff;font-size:19px;font-weight:650}a:first-child{border-color:var(--green);box-shadow:0 0 18px #39ff141a}a:active{border-color:var(--green);background:#15200f}.icon{width:34px;height:34px;flex-shrink:0;color:var(--green)}.arrow{margin-left:auto;color:#ddd;font-size:25px;font-weight:400}.pending{opacity:.55}.pending small{display:block;color:#aaa;font-size:11px;margin-top:4px;font-weight:400}footer{text-align:center;color:#777;font-size:11px;letter-spacing:1.6px;margin-top:32px}
+</style></head><body><header><svg class="brand" viewBox="0 0 240 150" role="img" aria-label="Misty Wood"><g fill="none" stroke="#39FF14" stroke-width="1.7"><circle cx="142" cy="83" r="56"/><circle cx="142" cy="83" r="51"/><circle cx="142" cy="83" r="46"/><circle cx="142" cy="83" r="41"/><circle cx="142" cy="83" r="36"/><circle cx="142" cy="83" r="31"/><circle cx="142" cy="83" r="26"/><circle cx="142" cy="83" r="21"/><circle cx="142" cy="83" r="16"/><circle cx="142" cy="83" r="11"/><circle cx="142" cy="83" r="6"/><circle cx="186" cy="53" r="38"/><circle cx="186" cy="53" r="33"/><circle cx="186" cy="53" r="28"/><circle cx="186" cy="53" r="23"/><circle cx="186" cy="53" r="18"/><circle cx="186" cy="53" r="13"/><circle cx="186" cy="53" r="8"/><circle cx="153" cy="27" r="25"/><circle cx="153" cy="27" r="20"/><circle cx="153" cy="27" r="15"/><circle cx="153" cy="27" r="10"/><circle cx="153" cy="27" r="5"/></g><g fill="white" font-family="Georgia,serif" font-size="35" font-weight="bold" letter-spacing="3"><text x="20" y="61">MISTY</text><text x="49" y="100">WOOD</text></g></svg><p class="subtitle">Рабочие процессы Misty Wood<br>в одном боте</p></header><nav>
+<a href="https://natalia93-coder.github.io/Misty_Wood_expenses_app/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 8H5a2 2 0 0 1 0-4h13v4M3 6v14a2 2 0 0 0 2 2h15a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2M22 13h-5a2 2 0 0 0 0 4h5"/></svg><span>Расходы</span><span class="arrow">›</span></a>
+<a href="https://natalia93-coder.github.io/MW-menu-app/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h8"/></svg><span>Заказ КП</span><span class="arrow">›</span></a>
+<div class="pending" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 2 10 5v10l-10 5-10-5V7zM2 7l10 5 10-5M12 12v10M7 4.5l10 5"/></svg><span>Списания<small>Подключается</small></span><span class="arrow">›</span></div></nav><footer>MISTY WOOD · INTERNAL TOOLS</footer><script>const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();try{tg.setHeaderColor("#000000");tg.setBackgroundColor("#000000");tg.setBottomBarColor("#000000")}catch(e){}}</script></body></html>
